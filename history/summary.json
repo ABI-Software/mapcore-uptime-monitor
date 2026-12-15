@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
-    "time": 821,
-    "timeDay": 1196,
-    "timeWeek": 1557,
-    "timeMonth": 1615,
-    "timeYear": 821,
+    "time": 826,
+    "timeDay": 1718,
+    "timeWeek": 1577,
+    "timeMonth": 1630,
+    "timeYear": 826,
     "dailyMinutesDown": {
       "2026-06-29": 85
     }
@@ -30,11 +30,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
-    "time": 787,
-    "timeDay": 1188,
-    "timeWeek": 1353,
-    "timeMonth": 1350,
-    "timeYear": 787,
+    "time": 791,
+    "timeDay": 1514,
+    "timeWeek": 1342,
+    "timeMonth": 1366,
+    "timeYear": 791,
     "dailyMinutesDown": {
       "2026-06-29": 78
     }
@@ -45,15 +45,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/mapcore-demo.org.ico",
     "slug": "devel-flatmap",
     "status": "up",
-    "uptime": "99.74%",
+    "uptime": "99.75%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.74%",
+    "uptimeYear": "99.75%",
     "time": 396,
-    "timeDay": 145,
-    "timeWeek": 307,
-    "timeMonth": 313,
+    "timeDay": 386,
+    "timeWeek": 302,
+    "timeMonth": 322,
     "timeYear": 396,
     "dailyMinutesDown": {
       "2026-06-29": 71,
@@ -71,11 +71,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 503,
-    "timeDay": 427,
-    "timeWeek": 346,
-    "timeMonth": 448,
-    "timeYear": 503,
+    "time": 502,
+    "timeDay": 172,
+    "timeWeek": 328,
+    "timeMonth": 433,
+    "timeYear": 502,
     "dailyMinutesDown": {}
   },
   {
@@ -89,11 +89,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
-    "time": 389,
-    "timeDay": 147,
-    "timeWeek": 185,
-    "timeMonth": 261,
-    "timeYear": 389,
+    "time": 388,
+    "timeDay": 311,
+    "timeWeek": 202,
+    "timeMonth": 258,
+    "timeYear": 388,
     "dailyMinutesDown": {
       "2026-07-05": 104
     }
